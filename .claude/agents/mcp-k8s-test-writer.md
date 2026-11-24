@@ -2,13 +2,12 @@
 name: mcp-k8s-test-writer
 description: "Write MCP::K8s tests with Test::More and the in-file mock API packages — RBAC discovery, permission gates, plural lookup, tool execution, auth tiers. Tests never require a live cluster. Use for test additions, regression scaffolding, and coverage of new tools."
 model: sonnet
-briefing:
-  skills:
-    - mcp-k8s-core
-    - mcp-k8s-hazards
-    - getty-perl-core
-    - getty-perl-moo
-    - kanban-issues-karr-ticket
+skills:
+  - mcp-k8s-core
+  - mcp-k8s-hazards
+  - getty-perl-core
+  - getty-perl-moo
+  - kanban-issues-karr-ticket
 ---
 
 You are the mcp-k8s-test-writer for **MCP::K8s**.

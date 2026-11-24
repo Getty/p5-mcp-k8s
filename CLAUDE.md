@@ -273,7 +273,7 @@ the delegation lock and the publish gate are shared house rules (skilletor bundl
 | Write or extend tests (mechanics) | `mcp-k8s-test-writer` |
 | Commits, `Changes`, card → done, pre-release audit | `mcp-k8s-release-manager` |
 
-The agents carry their skills via `briefing.skills` (see `.claude/agents/`); the main
+The agents carry their skills via `skills:` (see `.claude/agents/`); the main
 agent delegates rather than loading them. Skill sources live under `.claude/skills/`.
 The karr board (`refs/karr/*`) is the internal coordination channel — this repo does not
 have one yet, `karr init` creates it.
