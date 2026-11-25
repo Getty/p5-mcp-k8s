@@ -1,5 +1,9 @@
 {{$NEXT}}
 
+  - Requires IO::K8s 1.112 and Kubernetes::REST 1.111. IO::K8s 1.109
+    sent the CRD schema bounds minimum, maximum and multipleOf as JSON
+    strings, which the API server refuses.
+
 0.004     2026-10-31 01:38:48Z
   - Fix cluster-scoped permissions being empty. The RBAC discovery sent a
     SelfSubjectRulesReview without a namespace, which the API server
