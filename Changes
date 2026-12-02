@@ -1,6 +1,6 @@
 {{$NEXT}}
 
-  - Requires IO::K8s 1.113 and Kubernetes::REST 1.113. IO::K8s 1.109
+  - Requires IO::K8s 1.114 and Kubernetes::REST 1.114. IO::K8s 1.109
     sent the CRD schema bounds minimum, maximum and multipleOf as JSON
     strings, which the API server refuses.
 
