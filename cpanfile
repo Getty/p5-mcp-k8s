@@ -1,7 +1,7 @@
 requires 'perl', '5.020';
 requires 'IO::K8s', '1.114';
 requires 'JSON::MaybeXS', '1.002000';
-requires 'Kubernetes::REST', '1.114';
+requires 'Kubernetes::REST', '1.115';
 requires 'MCP', '0.15';
 requires 'Moo';
 requires 'namespace::clean';
