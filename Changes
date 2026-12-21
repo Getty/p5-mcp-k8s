@@ -1,5 +1,7 @@
 {{$NEXT}}
 
+  - Requires perl 5.022. MCP needs Syntax::Keyword::Try, whose
+    XS::Parse::Keyword does not install on perl 5.20.
   - Requires IO::K8s 1.114 and Kubernetes::REST 1.115. IO::K8s 1.109
     sent the CRD schema bounds minimum, maximum and multipleOf as JSON
     strings, which the API server refuses.
