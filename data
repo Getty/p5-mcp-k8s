@@ -1,0 +1,19 @@
+---
+claimed_at: 2026-12-24T03:09:55Z
+claimed_by: mcp-k8s-worker
+class: standard
+completed: 2026-12-24T03:09:55Z
+created: 2026-12-24T02:41:07Z
+id: 22
+priority: medium
+started: 2026-12-24T02:43:46Z
+status: done
+title: Treat a 3xx answer of the API server as an error
+updated: 2026-12-24T03:09:55Z
+---
+
+lib/MCP/K8s.pm lines 530, 544 and 552 test for status >= 400, so a 3xx fails only at JSON decoding and is swallowed. Kubernetes::REST 1.115 no longer follows redirects; report it like any other failed status.
+
+Fixed in the working tree, uncommitted: discovery checks every answer with check_response and reports failures on STDERR; tool errors redact Authorization values and withhold non-APIError detail for secrets; t/12-api-errors.t; suite green against Kubernetes::REST 1.115 checkout. For the Kubernetes-REST board: HTTPTinyIO reports 'Invalid HTTP header field value (Authorization): Bearer <token>' as a 599 body when the token holds a newline; inflate errors quote field values of the answer. CLAUDE.md and skills still say tier 3 is silent.
+
+Added: failed namespace listing reports on STDERR before the fallback; skills mcp-k8s-core and mcp-k8s-hazards say silent to the model, reported on STDERR; suite 159 tests green. Rule file mcp-k8s-rules.md still says keep it silent.
