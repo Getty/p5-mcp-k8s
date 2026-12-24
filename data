@@ -1,0 +1,6 @@
+{"action":"move","agent":"Torsten Raudssus","detail":"done","task_id":20,"ts":"2026-10-19T21:20:48Z"}
+{"action":"create","agent":"Torsten Raudssus","detail":"backlog","task_id":22,"ts":"2026-12-24T02:41:07Z"}
+{"action":"move","agent":"mcp-k8s-worker","detail":"in-progress","task_id":22,"ts":"2026-12-24T02:43:46Z"}
+{"action":"handoff","agent":"mcp-k8s-worker","detail":"review","task_id":22,"ts":"2026-12-24T02:46:38Z"}
+{"action":"edit","agent":"mcp-k8s-worker","detail":"review","task_id":22,"ts":"2026-12-24T02:50:44Z"}
+{"action":"move","agent":"mcp-k8s-worker","detail":"done","task_id":22,"ts":"2026-12-24T03:09:55Z"}
